@@ -4,6 +4,12 @@
 
 Meu foco é infraestrutura de TI, administração de redes e monitoramento de ambientes. Tenho interesse especial em Active Directory, Zabbix e Grafana, além de equipamentos e soluções de conectividade.
 
+## Tecnologias e áreas de interesse
+
+![Infraestrutura e monitoramento: Active Directory, Zabbix e Grafana](https://raw.githubusercontent.com/luizfezardo/luizfezardo/6dfae3bcfea67041223c6f2c0560cb38c70f5019/assets/infraestrutura.svg)
+
+![Redes e conectividade: Ubiquiti UniFi, Aruba e TP-Link](https://raw.githubusercontent.com/luizfezardo/luizfezardo/6dfae3bcfea67041223c6f2c0560cb38c70f5019/assets/redes.svg)
+
 ## Projeto principal
 
 [![Vertente — modele o terreno, visualize em 3D e exporte para Minecraft](https://raw.githubusercontent.com/luizfezardo/luizfezardo/6dfae3bcfea67041223c6f2c0560cb38c70f5019/assets/vertente-project.svg)](https://github.com/luizfezardo/Vertente-Terraformation)
@@ -20,12 +26,6 @@ Meu foco é infraestrutura de TI, administração de redes e monitoramento de am
 [Documentação e código-fonte](https://github.com/luizfezardo/Vertente-Terraformation) · [Histórico de versões](https://github.com/luizfezardo/Vertente-Terraformation/releases) · [Roadmap](https://github.com/luizfezardo/Vertente-Terraformation/blob/main/ROADMAP.md)
 
 </details>
-
-## Tecnologias e áreas de interesse
-
-![Infraestrutura e monitoramento: Active Directory, Zabbix e Grafana](https://raw.githubusercontent.com/luizfezardo/luizfezardo/6dfae3bcfea67041223c6f2c0560cb38c70f5019/assets/infraestrutura.svg)
-
-![Redes e conectividade: Ubiquiti UniFi, Aruba e TP-Link](https://raw.githubusercontent.com/luizfezardo/luizfezardo/6dfae3bcfea67041223c6f2c0560cb38c70f5019/assets/redes.svg)
 
 ## Atividade no GitHub
 
