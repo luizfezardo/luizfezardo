@@ -8,8 +8,8 @@ Estudo Ciência da Computação e meu foco é infraestrutura de TI, redes de com
 Gosto de entender como os serviços se comunicam e investigar problemas de conectividade, seja instalando um AP, organizando um rack ou indo a lugares onde poucos gostam de trabalhar para resolver uma falha.
 
 <picture>
-  <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/luizfezardo/luizfezardo/406ba49d1f5ed48b58b24050b6c27aafb210d424/assets/interesses-mobile.svg">
-  <img src="https://raw.githubusercontent.com/luizfezardo/luizfezardo/406ba49d1f5ed48b58b24050b6c27aafb210d424/assets/interesses.svg" width="846" alt="Infraestrutura e monitoramento • Active Directory, Zabbix e Grafana. Redes • Ubiquiti UniFi, Aruba e TP-Link Omada. Servidores e virtualização • Ubuntu Server, Docker e VMware. Hardware • Orange Pi e Raspberry Pi. Bancos de dados • SQL Server e MySQL.">
+  <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/luizfezardo/luizfezardo/221537e62edf5e29618ac8fc50bb1795fd8f3308/assets/interesses-mobile.svg">
+  <img src="https://raw.githubusercontent.com/luizfezardo/luizfezardo/221537e62edf5e29618ac8fc50bb1795fd8f3308/assets/interesses.svg" width="846" alt="Infraestrutura e monitoramento • Active Directory, Zabbix e Grafana. Redes • Ubiquiti UniFi, Aruba e TP-Link Omada. Servidores e virtualização • Ubuntu Server, Docker e VMware. Linux e hardware • Ubuntu, Orange Pi e Raspberry Pi. Bancos de dados • SQL Server e MySQL.">
 </picture>
 
 ## Projetos
