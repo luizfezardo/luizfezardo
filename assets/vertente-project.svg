@@ -8,7 +8,10 @@
  <clipPath id="shot1"><rect x="37" y="155" width="283" height="174" rx="5"/></clipPath>
  <clipPath id="shot2"><rect x="359" y="155" width="283" height="174" rx="5"/></clipPath>
  <clipPath id="shot3"><rect x="681" y="155" width="283" height="174" rx="5"/></clipPath>
-</defs>
+<radialGradient id="ambientSweep" gradientUnits="userSpaceOnUse" cx="-240" cy="190" r="310">
+<stop offset="0" stop-color="#344638"/><stop offset=".46" stop-color="#203129"/><stop offset="1" stop-color="#101a19"/>
+<animate attributeName="cx" values="-240;1210;-240" keyTimes="0;.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" dur="16s" repeatCount="indefinite"/>
+</radialGradient></defs><style>@media(prefers-reduced-motion:reduce){.projectSurface{fill:#101a19}}</style>
 <g clip-path="url(#frame)">
 <rect width="1000" height="400" fill="url(#bg)"/><rect width="1000" height="400" fill="url(#grid)"/>
 <g fill="none" stroke="#a3d98d" stroke-opacity=".10" stroke-width="1.2">
@@ -21,7 +24,7 @@
  <text x="965" y="47" text-anchor="end" font-family="monospace" font-size="12" fill="#bae485">MINECRAFT JAVA 1.20.1</text>
  <text x="965" y="67" text-anchor="end" font-size="12" fill="#b6c9c1">Windows · Exportação sem mods</text>
 </g>
-<g fill="#101a19" stroke="#52665b"><rect x="28" y="109" width="301" height="260" rx="10"/><rect x="350" y="109" width="301" height="260" rx="10"/><rect x="672" y="109" width="301" height="260" rx="10"/></g>
+<g class="projectSurface" fill="url(#ambientSweep)" stroke="#52665b"><rect x="28" y="109" width="301" height="260" rx="10"/><rect x="350" y="109" width="301" height="260" rx="10"/><rect x="672" y="109" width="301" height="260" rx="10"/></g>
 <g font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#eef5ed">
  <text x="43" y="137"><tspan fill="#bce781">01</tspan><tspan dx="12">Modele o terreno</tspan></text>
  <text x="365" y="137"><tspan fill="#bce781">02</tspan><tspan dx="12">Visualize em 3D</tspan></text>
