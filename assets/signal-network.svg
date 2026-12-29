@@ -26,12 +26,11 @@
   </g>
   <path d="M29 28h90M29 28v18M891 28h-90M891 28v18M891 282h-90M891 282v-18M29 282h90M29 282v-18" fill="none" stroke="#9ba8c7" stroke-opacity=".34"/>
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="54" y="65" font-family="monospace" font-size="12" letter-spacing="3" fill="#a4b3cb">SIGNAL / NETWORKS</text>
     <text x="52" y="127" font-size="51" font-weight="700" letter-spacing="-2" fill="#f6f1ff">Luiz Felipe</text>
     <text x="54" y="163" font-size="17" fill="#c4c7df">Infraestrutura de TI e redes</text>
     <rect x="54" y="187" width="305" height="2" rx="1" fill="url(#spectrum)"/>
     <text x="54" y="220" font-family="monospace" font-size="12" letter-spacing=".8" fill="#b4c2d6">ACTIVE DIRECTORY  /  ZABBIX</text>
-    <text x="54" y="241" font-family="monospace" font-size="12" letter-spacing=".8" fill="#b4c2d6">GRAFANA  /  NETWORKING</text>
+    <text x="54" y="241" font-family="monospace" font-size="12" letter-spacing=".8" fill="#b4c2d6">GRAFANA  /  UBIQUITI  /  UNIFI</text>
   </g>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
     <path d="M413 154H456l12-14 14 28 17-42 14 28h62" stroke="#97cce5" stroke-width="7" opacity=".12"/>
