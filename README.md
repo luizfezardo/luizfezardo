@@ -7,10 +7,10 @@ Estudo Ciência da Computação e meu foco é infraestrutura de TI, redes de com
 
 Gosto de entender como os serviços se comunicam e investigar problemas de conectividade, seja instalando um AP, organizando um rack ou indo a lugares onde poucos gostam de trabalhar para resolver uma falha.
 
-**Infraestrutura e monitoramento** · Active Directory, Zabbix e Grafana  
-**Redes** · Ubiquiti UniFi, Aruba e TP-Link Omada  
-**Linux e hardware** · Ubuntu, Orange Pi e Raspberry Pi  
-**Bancos de dados** · SQL Server e MySQL
+<picture>
+  <source media="(max-width: 680px)" srcset="assets/interesses-mobile.svg">
+  <img src="assets/interesses.svg" width="846" alt="Infraestrutura e monitoramento • Active Directory, Zabbix e Grafana. Redes • Ubiquiti UniFi, Aruba e TP-Link Omada. Linux e hardware • Ubuntu, Orange Pi e Raspberry Pi. Bancos de dados • SQL Server e MySQL.">
+</picture>
 
 ## Projetos
 
