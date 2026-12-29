@@ -27,6 +27,19 @@ Meu foco é infraestrutura de TI, administração de redes e monitoramento de am
 
 </details>
 
+### Mais capturas
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/luizfezardo/Vertente-Terraformation/blob/v0.6.0/docs/imagens/v06-relevo-depois.png"><img src="https://raw.githubusercontent.com/luizfezardo/Vertente-Terraformation/v0.6.0/docs/imagens/v06-relevo-depois.png" alt="Mapa procedural com rios, lagos e biomas" width="370"></a><br><sub>Geração procedural de terreno</sub></td>
+    <td width="50%"><a href="https://github.com/luizfezardo/Vertente-Terraformation/blob/v0.6.0/docs/imagens/v06-catalogo.png"><img src="https://raw.githubusercontent.com/luizfezardo/Vertente-Terraformation/v0.6.0/docs/imagens/v06-catalogo.png" alt="Catálogo visual de biomas" width="370"></a><br><sub>Seleção de biomas</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/luizfezardo/Vertente-Terraformation/blob/v0.6.0/docs/imagens/v06-misto.png"><img src="https://raw.githubusercontent.com/luizfezardo/Vertente-Terraformation/v0.6.0/docs/imagens/v06-misto.png" alt="Editor de espécies de árvores com prévia 3D" width="370"></a><br><sub>Editor de vegetação</sub></td>
+    <td width="50%"><a href="https://github.com/luizfezardo/Vertente-Terraformation/blob/v0.6.0/docs/imagens/v06-cliente-1056.png"><img src="https://raw.githubusercontent.com/luizfezardo/Vertente-Terraformation/v0.6.0/docs/imagens/v06-cliente-1056.png" alt="Mundo de 1056 blocos aberto no Minecraft Java 1.20.1" width="370"></a><br><sub>Mundo de teste no Minecraft</sub></td>
+  </tr>
+</table>
+
 ## Atividade no GitHub
 
 [Contribuições e projetos públicos](https://github.com/luizfezardo#js-contribution-activity)
