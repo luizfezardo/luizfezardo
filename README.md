@@ -14,7 +14,7 @@ Gosto de entender como os serviços se comunicam e investigar problemas de conec
 
 ## Projeto principal
 
-[![Vertente — modele o terreno, visualize em 3D e exporte para Minecraft](https://raw.githubusercontent.com/luizfezardo/luizfezardo/b20db92254525b6c98b89f5f6f71172b2623250b/assets/vertente-project.svg)](https://github.com/luizfezardo/Vertente-Terraformation)
+[![Vertente — modele o terreno, visualize em 3D e exporte para Minecraft](https://raw.githubusercontent.com/luizfezardo/luizfezardo/809cf9bb90f5739f64569cc65be990718b2d527b/assets/vertente-project.svg)](https://github.com/luizfezardo/Vertente-Terraformation)
 
 [**Vertente**](https://github.com/luizfezardo/Vertente-Terraformation) — Editor de terrenos e gerador procedural de mundos para Minecraft Java 1.20.1. [Versões e downloads](https://github.com/luizfezardo/Vertente-Terraformation/releases).
 
