@@ -8,7 +8,7 @@
  <clipPath id="shot1"><rect x="37" y="155" width="283" height="174" rx="5"/></clipPath>
  <clipPath id="shot2"><rect x="359" y="155" width="283" height="174" rx="5"/></clipPath>
  <clipPath id="shot3"><rect x="681" y="155" width="283" height="174" rx="5"/></clipPath>
-</defs><style>@media (prefers-reduced-motion: reduce){ .motion-art{display:none} }</style>
+</defs>
 <g clip-path="url(#frame)">
 <rect width="1000" height="400" fill="url(#bg)"/><rect width="1000" height="400" fill="url(#grid)"/>
 <g fill="none" stroke="#a3d98d" stroke-opacity=".10" stroke-width="1.2">
@@ -35,5 +35,5 @@
  <text x="43" y="349">Relevo, biomas, água e vegetação</text><text x="365" y="349">Confira a paisagem antes de exportar</text><text x="687" y="349">Mundo pronto para o Minecraft</text>
  <text x="34" y="389" fill="#9cac9f" font-size="10">Capturas reais do editor (Veredas) e de um mundo de teste exportado.</text>
 </g>
-<g class="motion-art" aria-hidden="true"><path d="M43 97H956" stroke="#425148" stroke-width="1.3" opacity=".55"/><rect x="43" y="96.4" width="68" height="1.5" rx=".75" fill="#b7d091" opacity=".72"><animateTransform attributeName="transform" type="translate" values="0 0;845 0;0 0" keyTimes="0;.5;1" dur="12s" repeatCount="indefinite"/></rect></g></g><rect x=".5" y=".5" width="999" height="399" rx="18" fill="none" stroke="#53695b"/>
+</g><rect x=".5" y=".5" width="999" height="399" rx="18" fill="none" stroke="#53695b"/>
 </svg>
