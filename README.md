@@ -1,4 +1,4 @@
-![Luiz Felipe — Infraestrutura de TI e redes, representadas por um prisma triangular e um espectro de cores](https://raw.githubusercontent.com/luizfezardo/luizfezardo/a5d823c09429f71735c6db232ecc7610e58c5285/assets/signal-network.svg)
+![Luiz Felipe — Infraestrutura de TI e redes, representadas por um prisma triangular e um espectro de cores](https://raw.githubusercontent.com/luizfezardo/luizfezardo/2351ff1e2bc975cc6c6f3da94d804d4f65efed83/assets/signal-network.svg)
 
 ## Sobre mim
 
@@ -8,7 +8,7 @@ Meu foco é infraestrutura de TI, administração de redes e monitoramento de am
 
 ![Infraestrutura e monitoramento: Active Directory, Zabbix e Grafana](https://raw.githubusercontent.com/luizfezardo/luizfezardo/b20db92254525b6c98b89f5f6f71172b2623250b/assets/infraestrutura.svg)
 
-![Redes e conectividade: Ubiquiti UniFi, Aruba e TP-Link](https://raw.githubusercontent.com/luizfezardo/luizfezardo/b20db92254525b6c98b89f5f6f71172b2623250b/assets/redes.svg)
+![Redes e conectividade: Ubiquiti UniFi, Aruba e TP-Link / Omada](https://raw.githubusercontent.com/luizfezardo/luizfezardo/2351ff1e2bc975cc6c6f3da94d804d4f65efed83/assets/redes.svg)
 
 ## Projeto principal
 
