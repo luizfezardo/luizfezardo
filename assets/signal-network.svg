@@ -31,13 +31,13 @@
 <path d="M706.70 140.00L920 171V181L708.65 143.40Z" fill="#f05b61"/><path d="M708.65 143.40L920 181V191L710.59 146.80Z" fill="#f5a049"/><path d="M710.59 146.80L920 191V201L712.54 150.20Z" fill="#f3d75e"/><path d="M712.54 150.20L920 201V211L714.49 153.60Z" fill="#6dc674"/><path d="M714.49 153.60L920 211V221L716.44 157.00Z" fill="#5da9ef"/><path d="M716.44 157.00L920 221V231L718.39 160.40Z" fill="#9a7ce9"/>
 <g class="organic-light" aria-hidden="true">
  <ellipse rx="34" ry="10" fill="url(#softLight)" opacity="0">
-  <animateMotion dur="7s" repeatCount="indefinite" rotate="auto" path="M365 194 L598 160 L712.5 150" keyPoints="0;1;1" keyTimes="0;.47;1" calcMode="linear"/>
-  <animate attributeName="opacity" values="0;.75;.85;.65;0;0" keyTimes="0;.10;.30;.40;.49;1" dur="7s" repeatCount="indefinite"/>
+  <animateMotion dur="5s" repeatCount="indefinite" rotate="auto" path="M365 194 L598 160 L712.5 150" keyPoints="0;1;1" keyTimes="0;.47;1" calcMode="linear"/>
+  <animate attributeName="opacity" values="0;.75;.85;.65;0;0" keyTimes="0;.10;.30;.40;.49;1" dur="5s" repeatCount="indefinite"/>
  </ellipse>
  <g clip-path="url(#rainbowClip)">
   <rect x="600" y="110" width="145" height="150" fill="url(#pulseLight)" opacity="0">
-   <animateTransform attributeName="transform" type="translate" values="0 0;0 0;330 0;330 0" keyTimes="0;.35;.95;1" dur="7s" repeatCount="indefinite"/>
-   <animate attributeName="opacity" values="0;0;.8;1;.8;0" keyTimes="0;.34;.48;.62;.83;1" dur="7s" repeatCount="indefinite"/>
+   <animateTransform attributeName="transform" type="translate" values="0 0;0 0;330 0;330 0" keyTimes="0;.35;.95;1" dur="5s" repeatCount="indefinite"/>
+   <animate attributeName="opacity" values="0;0;.8;1;.8;0" keyTimes="0;.34;.48;.62;.83;1" dur="5s" repeatCount="indefinite"/>
   </rect>
  </g>
 </g>
