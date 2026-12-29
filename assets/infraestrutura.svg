@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="920" height="174" viewBox="0 0 920 174" role="img" aria-labelledby="title desc">
 <title id="title">Infraestrutura e monitoramento</title><desc id="desc">Active Directory: domínios, usuários e políticas. Zabbix: disponibilidade e alertas. Grafana: dashboards e métricas.</desc><metadata>Logos de referência: devicons/devicon (Windows 11), gilbarbara/logos (Zabbix e Grafana). Marcas pertencem aos respectivos titulares.</metadata>
-<defs><linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0e1015"/><stop offset="1" stop-color="#151722"/></linearGradient><linearGradient id="stripe"><stop stop-color="#388ae8"/><stop offset=".5" stop-color="#df555a"/><stop offset="1" stop-color="#e5a24a"/></linearGradient></defs><style>@media (prefers-reduced-motion: reduce){ .motion-art{display:none} }</style>
+<defs><linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0e1015"/><stop offset="1" stop-color="#151722"/></linearGradient><linearGradient id="stripe"><stop stop-color="#388ae8"/><stop offset=".5" stop-color="#df555a"/><stop offset="1" stop-color="#e5a24a"/></linearGradient></defs>
 <rect x=".5" y=".5" width="919" height="173" rx="15" fill="url(#base)" stroke="#353941"/>
 <g font-family="Arial, Helvetica, sans-serif">
 <rect x="19" y="19" width="4" height="17" rx="2" fill="url(#stripe)"/>
@@ -49,4 +49,4 @@
 <text x="723" y="108" font-size="12.2" fill="#c5c9d2">Dashboards</text>
 <text x="723" y="125" font-size="12.2" fill="#c5c9d2">e métricas</text>
 </g>
-</g><g class="motion-art" aria-hidden="true"><path d="M758 28H893" stroke="#50545e" stroke-width="1.1" opacity=".6"/><circle cx="758" cy="28" r="2" fill="#747985"/><circle cx="893" cy="28" r="2" fill="#747985"/><circle r="2.6" fill="#b5a9d9" opacity=".85"><animateMotion path="M758 28H893" dur="7s" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear" repeatCount="indefinite"/></circle></g></svg>
+</g></svg>
