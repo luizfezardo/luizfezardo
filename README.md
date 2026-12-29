@@ -12,7 +12,7 @@ Meu foco é infraestrutura de TI, administração de redes e monitoramento de am
 
 ## Projeto principal
 
-[![Vertente — modele o terreno, visualize em 3D e exporte para Minecraft](https://raw.githubusercontent.com/luizfezardo/luizfezardo/6dfae3bcfea67041223c6f2c0560cb38c70f5019/assets/vertente-project.svg)](https://github.com/luizfezardo/Vertente-Terraformation)
+[![Vertente — modele o terreno, visualize em 3D e exporte para Minecraft](https://raw.githubusercontent.com/luizfezardo/luizfezardo/4ecf964adf1f7ae638086ee392b0fff759d09627/assets/vertente-project.svg)](https://github.com/luizfezardo/Vertente-Terraformation)
 
 [**Vertente**](https://github.com/luizfezardo/Vertente-Terraformation) — Editor de terrenos e gerador procedural de mundos para Minecraft Java 1.20.1. [Versões e downloads](https://github.com/luizfezardo/Vertente-Terraformation/releases).
 
