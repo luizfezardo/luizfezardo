@@ -1,8 +1,10 @@
 ![Luiz Felipe — Infraestrutura de TI e redes, representadas por um prisma triangular e um espectro de cores](https://raw.githubusercontent.com/luizfezardo/luizfezardo/2351ff1e2bc975cc6c6f3da94d804d4f65efed83/assets/signal-network.svg)
 
-## Sobre mim
+## Oi, eu sou o Luiz Felipe
 
-Meu foco é infraestrutura de TI, administração de redes e monitoramento de ambientes. Tenho interesse especial em Active Directory, Zabbix e Grafana, além de equipamentos e soluções de conectividade.
+Estudo Ciência da Computação e meu foco é infraestrutura de TI, redes de computadores e administração de sistemas.
+
+Gosto de entender como os serviços se comunicam, investigar problemas de conectividade e montar ambientes de monitoramento com Zabbix e Grafana. Também me interesso por Active Directory e pela configuração de equipamentos de rede.
 
 ## Tecnologias e áreas de interesse
 
