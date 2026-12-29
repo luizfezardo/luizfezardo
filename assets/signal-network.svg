@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="310" viewBox="0 0 920 310" role="img" aria-labelledby="title desc">
+<title id="title">Luiz Felipe | Infraestrutura de TI</title>
+<desc id="desc">Uma malha de rede noturna com um núcleo geométrico que refrata um sinal em conexões coloridas.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#090a19"/><stop offset=".55" stop-color="#14132b"/><stop offset="1" stop-color="#06141c"/>
+  </linearGradient>
+  <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#ed71b1"/><stop offset=".27" stop-color="#f2bd74"/><stop offset=".52" stop-color="#d4ec91"/><stop offset=".76" stop-color="#6cdde1"/><stop offset="1" stop-color="#9b8ff6"/>
+  </linearGradient>
+  <radialGradient id="halo"><stop stop-color="#4f3987" stop-opacity=".45"/><stop offset="1" stop-color="#16132e" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+    <path d="M26 0H0V26" fill="none" stroke="#90aad0" stroke-opacity=".07" stroke-width="1"/>
+  </pattern>
+  <clipPath id="frame"><rect x="1" y="1" width="918" height="308" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="920" height="310" fill="url(#bg)"/>
+  <rect width="920" height="310" fill="url(#grid)"/>
+  <ellipse cx="663" cy="156" rx="268" ry="194" fill="url(#halo)"/>
+  <g fill="none" stroke="#7d70b9" opacity=".2" stroke-width="1">
+    <ellipse cx="671" cy="154" rx="142" ry="111" transform="rotate(-23 671 154)"/>
+    <ellipse cx="671" cy="154" rx="174" ry="131" transform="rotate(-23 671 154)"/>
+    <ellipse cx="671" cy="154" rx="206" ry="151" transform="rotate(-23 671 154)"/>
+    <ellipse cx="671" cy="154" rx="238" ry="171" transform="rotate(-23 671 154)"/>
+  </g>
+  <path d="M29 28h90M29 28v18M891 28h-90M891 28v18M891 282h-90M891 282v-18M29 282h90M29 282v-18" fill="none" stroke="#9ba8c7" stroke-opacity=".34"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="54" y="65" font-family="monospace" font-size="12" letter-spacing="3" fill="#a4b3cb">SIGNAL / NETWORKS</text>
+    <text x="52" y="127" font-size="51" font-weight="700" letter-spacing="-2" fill="#f6f1ff">Luiz Felipe</text>
+    <text x="54" y="163" font-size="17" fill="#c4c7df">Infraestrutura de TI e redes</text>
+    <rect x="54" y="187" width="305" height="2" rx="1" fill="url(#spectrum)"/>
+    <text x="54" y="220" font-family="monospace" font-size="12" letter-spacing=".8" fill="#b4c2d6">ACTIVE DIRECTORY  /  ZABBIX</text>
+    <text x="54" y="241" font-family="monospace" font-size="12" letter-spacing=".8" fill="#b4c2d6">GRAFANA  /  NETWORKING</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M413 154H456l12-14 14 28 17-42 14 28h62" stroke="#97cce5" stroke-width="7" opacity=".12"/>
+    <path d="M413 154H456l12-14 14 28 17-42 14 28h62" stroke="#c9e7f1" stroke-width="1.6"/>
+    <circle cx="413" cy="154" r="4" fill="#c9e7f1" stroke="none"/>
+    <path d="M632 84 703 124 703 184 632 225 561 184 561 124Z" stroke="#b6b3ff" stroke-opacity=".55" stroke-width="1.5" fill="#151e3b" fill-opacity=".74"/>
+    <path d="M632 84v70m71-30-71 30-71-30m71 30v71m-71-41 71-40 71 40" stroke="#b6b3ff" stroke-opacity=".46" stroke-width="1.1"/>
+    <path d="M632 101 684 131 684 177 632 207 580 177 580 131Z" stroke="#d3d2ff" stroke-opacity=".8" stroke-width="1.2"/>
+    <path d="M632 101l52 76-104-46 52 76 52-76-104 46Z" stroke="#92e7df" stroke-opacity=".65" stroke-width="1.05"/>
+    <circle cx="632" cy="154" r="21" fill="#c7c4fe" fill-opacity=".08" stroke="#c7c4fe" stroke-opacity=".7"/>
+    <circle cx="632" cy="154" r="7" fill="#edeeff" stroke="none"/>
+    <g stroke-width="7" opacity=".10">
+      <path d="M686 129C738 108 764 66 844 64" stroke="#e986b6"/>
+      <path d="M695 141C752 127 776 107 865 109" stroke="#f5bf79"/>
+      <path d="M702 154H880" stroke="#cde788"/>
+      <path d="M695 168C752 181 776 200 865 199" stroke="#73dce4"/>
+      <path d="M686 180C738 202 764 243 844 244" stroke="#a798f7"/>
+    </g>
+    <g stroke-width="2">
+      <path d="M686 129C738 108 764 66 844 64" stroke="#e986b6"/>
+      <path d="M695 141C752 127 776 107 865 109" stroke="#f5bf79"/>
+      <path d="M702 154H880" stroke="#cde788"/>
+      <path d="M695 168C752 181 776 200 865 199" stroke="#73dce4"/>
+      <path d="M686 180C738 202 764 243 844 244" stroke="#a798f7"/>
+    </g>
+    <g stroke-width="1.4" fill="#10172a">
+      <circle cx="844" cy="64" r="8" stroke="#e986b6"/><circle cx="865" cy="109" r="8" stroke="#f5bf79"/><circle cx="880" cy="154" r="8" stroke="#cde788"/><circle cx="865" cy="199" r="8" stroke="#73dce4"/><circle cx="844" cy="244" r="8" stroke="#a798f7"/>
+    </g>
+    <g stroke="none">
+      <circle cx="844" cy="64" r="3" fill="#e986b6"/><circle cx="865" cy="109" r="3" fill="#f5bf79"/><circle cx="880" cy="154" r="3" fill="#cde788"/><circle cx="865" cy="199" r="3" fill="#73dce4"/><circle cx="844" cy="244" r="3" fill="#a798f7"/>
+    </g>
+    <g stroke-width="1" stroke="#b2b9d9" opacity=".34" stroke-dasharray="3 5"><path d="M844 72 865 101m0 16 15 29m0 16-15 29m0 16-21 29"/></g>
+  </g>
+  <g fill="#f0eafa" opacity=".65">
+    <circle cx="541" cy="48" r="1.5"/><circle cx="737" cy="41" r="1.3"/><circle cx="786" cy="264" r="1.4"/><circle cx="529" cy="253" r="1.2"/><circle cx="851" cy="29" r="1.2"/><circle cx="458" cy="67" r="1.2"/>
+  </g>
+  <text x="632" y="272" text-anchor="middle" font-family="monospace" font-size="9" letter-spacing="2" fill="#8fa4c0">CORE / SIGNAL FLOW</text>
+</g>
+<rect x=".5" y=".5" width="919" height="309" rx="20" fill="none" stroke="#687197" stroke-opacity=".55"/>
+</svg>
