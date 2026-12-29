@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="250" viewBox="0 0 920 250" role="img" aria-labelledby="title desc">
+<title id="title">Rede corporativa</title><desc id="desc">Topologia ilustrativa, com tráfego animado da internet pelo firewall e switch principal até servidores, estações e rede Wi-Fi.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d111a"/><stop offset="1" stop-color="#172027"/></linearGradient>
+ <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#202832"/><stop offset="1" stop-color="#151a21"/></linearGradient>
+ <radialGradient id="traffic"><stop offset="0" stop-color="#d4f8ff" stop-opacity=".98"/><stop offset=".28" stop-color="#9be5ef" stop-opacity=".65"/><stop offset="1" stop-color="#7cbbce" stop-opacity="0"/></radialGradient>
+ <radialGradient id="aura"><stop stop-color="#294c59" stop-opacity=".35"/><stop offset="1" stop-color="#18222d" stop-opacity="0"/></radialGradient>
+</defs>
+<style>@media(prefers-reduced-motion:reduce){.flow{display:none}}</style>
+<rect x=".5" y=".5" width="919" height="249" rx="15" fill="url(#bg)" stroke="#3a424c"/>
+<ellipse cx="483" cy="124" rx="290" ry="118" fill="url(#aura)"/>
+<g fill="none" stroke="#4f6977" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M158 124H218M346 124H408M560 124H626M626 124V43H704M626 124H704M626 124V205H704"/>
+ <circle cx="626" cy="124" r="3" fill="#819ba6" stroke="none"/>
+</g>
+<ellipse class="flow" rx="27" ry="7" fill="url(#traffic)" opacity="0">
+ <animateMotion path="M94 124H282H480H626V43H804" rotate="auto" dur="12s" begin="0s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.32;1" calcMode="linear"/>
+ <animate attributeName="opacity" values="0;.95;.95;0;0" keyTimes="0;.02;.27;.32;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+ </ellipse><ellipse class="flow" rx="27" ry="7" fill="url(#traffic)" opacity="0">
+ <animateMotion path="M94 124H282H480H626V124H804" rotate="auto" dur="12s" begin="4s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.32;1" calcMode="linear"/>
+ <animate attributeName="opacity" values="0;.95;.95;0;0" keyTimes="0;.02;.27;.32;1" dur="12s" begin="4s" repeatCount="indefinite"/>
+ </ellipse><ellipse class="flow" rx="27" ry="7" fill="url(#traffic)" opacity="0">
+ <animateMotion path="M94 124H282H480H626V205H804" rotate="auto" dur="12s" begin="8s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.32;1" calcMode="linear"/>
+ <animate attributeName="opacity" values="0;.95;.95;0;0" keyTimes="0;.02;.27;.32;1" dur="12s" begin="8s" repeatCount="indefinite"/>
+ </ellipse>
+<g font-family="Arial, Helvetica, sans-serif">
+ <g>
+ <rect x="30" y="78" width="128" height="92" rx="11" fill="url(#card)" stroke="#465766"/>
+ <g fill="none" stroke="#a5bfce" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M77 117h35a8 8 0 0 0 1-16 12 12 0 0 0-22-4 8 8 0 0 0-14 5 8 8 0 0 0 0 15Z"/>
+ <path d="M91 107h10m-4-4 4 4-4 4"/>
+ </g>
+ <text x="94" y="145" text-anchor="middle" fill="#e6edf3" font-size="13.5" font-weight="700">Internet</text>
+ </g>
+ <g>
+ <rect x="218" y="78" width="128" height="92" rx="11" fill="url(#card)" stroke="#465766"/>
+ <g fill="none" stroke="#c5b5d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M282 91l17 6v13c0 8-8 14-17 18-9-4-17-10-17-18V97Z"/><path d="M273 108l6 6 12-12"/></g>
+ <text x="282" y="145" text-anchor="middle" fill="#e6edf3" font-size="13.5" font-weight="700">Firewall</text>
+ </g>
+ <g>
+ <rect x="408" y="78" width="152" height="92" rx="11" fill="url(#card)" stroke="#5c7683"/>
+ <rect x="427" y="97" width="114" height="23" rx="4" fill="#131922" stroke="#90acbb" stroke-width="1.4"/>
+ <rect x="435" y="106" width="7" height="5" rx="1" fill="#677a88"/><rect x="446" y="106" width="7" height="5" rx="1" fill="#677a88"/><rect x="457" y="106" width="7" height="5" rx="1" fill="#677a88"/><rect x="468" y="106" width="7" height="5" rx="1" fill="#677a88"/><rect x="479" y="106" width="7" height="5" rx="1" fill="#677a88"/><rect x="490" y="106" width="7" height="5" rx="1" fill="#677a88"/><rect x="501" y="106" width="7" height="5" rx="1" fill="#677a88"/><rect x="512" y="106" width="7" height="5" rx="1" fill="#677a88"/>
+ <circle cx="531" cy="107" r="2.1" fill="#8ed1a9"/>
+ <path d="M440 91h87" stroke="#8ba9b5" stroke-width="1.2" opacity=".5"/>
+ <text x="484" y="145" text-anchor="middle" fill="#e6edf3" font-size="13.5" font-weight="700">Switch principal</text>
+ </g>
+ <g>
+ <rect x="704" y="13" width="186" height="60" rx="10" fill="url(#card)" stroke="#465766"/>
+ <g transform="translate(717 24)" fill="none" stroke="#a5bfce" stroke-width="1.5"><rect width="33" height="13" rx="2.5"/><rect y="17" width="33" height="13" rx="2.5"/><path d="M7 6h12M7 23h12"/><circle cx="26" cy="6" r="1.3" fill="#87c6a3" stroke="none"/><circle cx="26" cy="23" r="1.3" fill="#87c6a3" stroke="none"/></g>
+ <text x="762" y="38" font-size="13.5" font-weight="700" fill="#e6edf3">Servidores</text><text x="762" y="55" font-size="10.5" fill="#abb9c6">AD · Serviços internos</text>
+ </g>
+ <g>
+ <rect x="704" y="94" width="186" height="60" rx="10" fill="url(#card)" stroke="#465766"/>
+ <g transform="translate(717 106)" fill="none" stroke="#a5bfce" stroke-width="1.5" stroke-linecap="round"><rect x="0" y="0" width="34" height="23" rx="3"/><path d="M17 23v7M8 30h18"/></g>
+ <text x="762" y="118" font-size="13.5" font-weight="700" fill="#e6edf3">Estações</text><text x="762" y="135" font-size="10.5" fill="#abb9c6">Rede administrativa</text>
+ </g>
+ <g>
+ <rect x="704" y="175" width="186" height="60" rx="10" fill="url(#card)" stroke="#465766"/>
+ <g transform="translate(717 186)" fill="none" stroke="#a5bfce" stroke-width="1.8" stroke-linecap="round"><path d="M0 9q17-17 34 0M5 15q12-12 24 0M11 21q6-6 12 0"/><circle cx="17" cy="27" r="2" fill="#87c6a3" stroke="none"/></g>
+ <text x="762" y="199" font-size="13.5" font-weight="700" fill="#e6edf3">Pontos de acesso</text><text x="762" y="216" font-size="10.5" fill="#abb9c6">Wi-Fi corporativo</text>
+ </g>
+</g>
+</svg>
