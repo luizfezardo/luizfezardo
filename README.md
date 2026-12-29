@@ -9,7 +9,8 @@ Gosto de entender como os serviços se comunicam e investigar problemas de conec
 
 **Infraestrutura e monitoramento** · Active Directory, Zabbix e Grafana  
 **Redes** · Ubiquiti UniFi, Aruba e TP-Link Omada  
-**Linux e hardware** · Ubuntu, Orange Pi e Raspberry Pi
+**Linux e hardware** · Ubuntu, Orange Pi e Raspberry Pi  
+**Bancos de dados** · SQL Server e MySQL
 
 ## Projetos
 
