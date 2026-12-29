@@ -6,5 +6,6 @@ Interesse em infraestrutura de TI e redes de computadores.
 
 - Active Directory
 - Zabbix
+- Grafana
 - Redes de computadores
 - Infraestrutura de TI
