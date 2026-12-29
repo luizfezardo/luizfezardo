@@ -1,13 +1,10 @@
 # Luiz Felipe
 
-Interesses em infraestrutura de TI, redes de computadores e geografia.
+Interesse em infraestrutura de TI e redes de computadores.
 
-## Tecnologias
+## Tecnologias e áreas de interesse
 
 - Active Directory
 - Zabbix
 - Redes de computadores
-
-## Interesses
-
-Geografia e infraestrutura de TI.
+- Infraestrutura de TI
