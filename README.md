@@ -10,6 +10,7 @@ Meu foco é infraestrutura de TI, redes de computadores e monitoramento de ambie
 | :--- | :--- |
 | 🔹 **Active Directory** | Administração de domínios, usuários e políticas de grupo |
 | 🟣 **Redes** | Conectividade, endereçamento, serviços de rede e diagnóstico |
+| 🟡 **Ubiquiti / UniFi** | Gerenciamento de redes e equipamentos |
 | 🟠 **Zabbix** | Monitoramento de infraestrutura e disponibilidade |
 | 🟢 **Grafana** | Dashboards e visualização de métricas |
 
