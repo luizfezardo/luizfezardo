@@ -4,7 +4,7 @@
 
 Estudo Ciência da Computação e meu foco é infraestrutura de TI, redes de computadores e administração de sistemas.
 
-Gosto de entender como os serviços se comunicam, investigar problemas de conectividade e montar ambientes de monitoramento com Zabbix e Grafana. Também me interesso por Active Directory e pela configuração de equipamentos de rede.
+Gosto de trabalhar com infraestrutura na prática, seja subindo uma escada para instalar um access point, organizando um rack ou investigando uma falha na rede. Tenho interesse especial em Active Directory e no monitoramento de ambientes com Zabbix e Grafana.
 
 ## Tecnologias e áreas de interesse
 
