@@ -27,6 +27,10 @@ Meu foco é infraestrutura de TI, administração de redes e monitoramento de am
 
 ![Redes e conectividade: Ubiquiti UniFi, Aruba e TP-Link](https://raw.githubusercontent.com/luizfezardo/luizfezardo/6dfae3bcfea67041223c6f2c0560cb38c70f5019/assets/redes.svg)
 
+## Rede corporativa
+
+![Topologia ilustrativa de uma rede de empresa: internet, firewall, switch principal, servidores, estações e Wi-Fi](https://raw.githubusercontent.com/luizfezardo/luizfezardo/81f49ba4424c9f2dfa6622113fc2b5c5105811e5/assets/rede-corporativa.svg)
+
 ## Atividade no GitHub
 
 [Contribuições e projetos públicos](https://github.com/luizfezardo#js-contribution-activity)
