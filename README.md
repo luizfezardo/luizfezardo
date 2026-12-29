@@ -1,11 +1,19 @@
-# Luiz Felipe
+![Luiz Felipe — Infraestrutura de TI e redes, representadas por um núcleo de conexões em espectro de cores](assets/signal-network.svg)
 
-Interesse em infraestrutura de TI e redes de computadores.
+## Sobre mim
 
-## Tecnologias e áreas de interesse
+Meu foco é infraestrutura de TI, redes de computadores e monitoramento de ambientes.
 
-- Active Directory
-- Zabbix
-- Grafana
-- Redes de computadores
-- Infraestrutura de TI
+## Áreas de interesse
+
+| | Área |
+| :--- | :--- |
+| 🔹 **Active Directory** | Administração de domínios, usuários e políticas de grupo |
+| 🟣 **Redes** | Conectividade, endereçamento, serviços de rede e diagnóstico |
+| 🟠 **Zabbix** | Monitoramento de infraestrutura e disponibilidade |
+| 🟢 **Grafana** | Dashboards e visualização de métricas |
+
+## Projeto em destaque
+
+[**Vertente**](https://github.com/luizfezardo/Vertente-Terraformation) — Editor de terrenos e gerador procedural de mundos para Minecraft.
+
