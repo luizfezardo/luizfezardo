@@ -1,16 +1,26 @@
-![Luiz Felipe — Infraestrutura de TI e redes, representadas por um prisma triangular e um espectro de cores](https://raw.githubusercontent.com/luizfezardo/luizfezardo/2351ff1e2bc975cc6c6f3da94d804d4f65efed83/assets/signal-network.svg)
+<p align="center">
+  <picture>
+    <source media="(max-width: 680px)" srcset="assets/abertura-mobile.svg">
+    <img src="assets/abertura.svg" width="846" alt="Luiz Felipe · Infraestrutura de TI e redes · @luizfezardo">
+  </picture>
+</p>
 
 ## Oi, eu sou o Luiz Felipe
 
-Estudo Ciência da Computação e meu foco é infraestrutura de TI, redes de computadores e administração de sistemas.
+Estudo **Ciência da Computação** e meu foco é **infraestrutura de TI, redes de computadores e administração de sistemas**.
 
-Gosto de entender como os serviços se comunicam e investigar problemas de conectividade, seja instalando um AP, organizando um rack ou indo a lugares onde poucos gostam de trabalhar para resolver uma falha. Também me interesso por Active Directory e pelo monitoramento de ambientes com Zabbix e Grafana.
+Gosto de entender como os serviços se comunicam e investigar problemas de conectividade, seja instalando um AP, organizando um rack ou indo a lugares onde poucos gostam de trabalhar para resolver uma falha.
+
+Também me interesso por Active Directory e pelo monitoramento de ambientes com Zabbix e Grafana.
 
 ## Tecnologias e áreas de interesse
 
-![Infraestrutura e monitoramento: Active Directory, Zabbix e Grafana](https://raw.githubusercontent.com/luizfezardo/luizfezardo/b20db92254525b6c98b89f5f6f71172b2623250b/assets/infraestrutura.svg)
-
-![Redes e conectividade: Ubiquiti UniFi, Aruba e TP-Link / Omada](https://raw.githubusercontent.com/luizfezardo/luizfezardo/2351ff1e2bc975cc6c6f3da94d804d4f65efed83/assets/redes.svg)
+<p align="center">
+  <picture>
+    <source media="(max-width: 680px)" srcset="assets/tecnologias-mobile.svg">
+    <img src="assets/tecnologias.svg" width="846" alt="Infraestrutura e monitoramento com Active Directory, Zabbix e Grafana. Redes e conectividade com Ubiquiti UniFi, Aruba e TP-Link Omada.">
+  </picture>
+</p>
 
 ## Projetos
 
@@ -23,6 +33,9 @@ Gosto de entender como os serviços se comunicam e investigar problemas de conec
   </a>
 </p>
 
-## Atividade no GitHub
-
-[Contribuições e projetos públicos](https://github.com/luizfezardo#js-contribution-activity)
+<p align="center">
+  <a href="https://github.com/luizfezardo#js-contribution-activity"><picture>
+    <source media="(max-width: 680px)" srcset="assets/atividade-mobile.svg">
+    <img src="assets/atividade.svg" width="846" alt="Atividade no GitHub · Ver contribuições e projetos públicos">
+  </picture></a>
+</p>
