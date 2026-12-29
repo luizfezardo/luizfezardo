@@ -16,7 +16,9 @@ Meu foco é infraestrutura de TI, redes de computadores e monitoramento de ambie
 | 🟠 **Zabbix** | Monitoramento de infraestrutura e disponibilidade |
 | 🟢 **Grafana** | Dashboards e visualização de métricas |
 
-## Projeto em destaque
+## Projeto principal
 
-[**Vertente**](https://github.com/luizfezardo/Vertente-Terraformation) — Editor de terrenos e gerador procedural de mundos para Minecraft.
+[![Vertente — modele o terreno, visualize em 3D e exporte para Minecraft](assets/vertente-project.svg)](https://github.com/luizfezardo/Vertente-Terraformation)
+
+[**Vertente**](https://github.com/luizfezardo/Vertente-Terraformation) — Editor de terrenos e gerador procedural de mundos para Minecraft Java 1.20.1. [Versões e downloads](https://github.com/luizfezardo/Vertente-Terraformation/releases).
 
