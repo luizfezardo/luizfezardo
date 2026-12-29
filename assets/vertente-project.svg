@@ -8,7 +8,7 @@
  <clipPath id="shot1"><rect x="37" y="155" width="283" height="174" rx="5"/></clipPath>
  <clipPath id="shot2"><rect x="359" y="155" width="283" height="174" rx="5"/></clipPath>
  <clipPath id="shot3"><rect x="681" y="155" width="283" height="174" rx="5"/></clipPath>
-</defs>
+</defs><style>@media (prefers-reduced-motion: reduce){ .motion-art{display:none} }</style>
 <g clip-path="url(#frame)">
 <rect width="1000" height="400" fill="url(#bg)"/><rect width="1000" height="400" fill="url(#grid)"/>
 <g fill="none" stroke="#a3d98d" stroke-opacity=".10" stroke-width="1.2">
@@ -35,5 +35,11 @@
  <text x="43" y="349">Relevo, biomas, água e vegetação</text><text x="365" y="349">Confira a paisagem antes de exportar</text><text x="687" y="349">Mundo pronto para o Minecraft</text>
  <text x="34" y="389" fill="#9cac9f" font-size="10">Capturas reais do editor (Veredas) e de um mundo de teste exportado.</text>
 </g>
-</g><rect x=".5" y=".5" width="999" height="399" rx="18" fill="none" stroke="#53695b"/>
+<g class="motion-art" aria-hidden="true">
+<path d="M43 97H956" stroke="#405247" stroke-width="2" stroke-linecap="round"/>
+<rect x="43" y="96" width="92" height="2" rx="1" fill="#c6ed93" opacity=".85"><animateTransform attributeName="transform" type="translate" values="0 0;821 0" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.07;.94;1" dur="6s" repeatCount="indefinite"/></rect>
+<circle r="3.5" fill="#dcfba5" opacity="0"><animateMotion path="M330 242H348" dur="6s" keyPoints="0;0;1;1" keyTimes="0;.26;.36;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.26;.30;.37;1" dur="6s" repeatCount="indefinite"/></circle>
+<circle r="3.5" fill="#dcfba5" opacity="0"><animateMotion path="M652 242H670" dur="6s" keyPoints="0;0;1;1" keyTimes="0;.59;.69;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.59;.63;.70;1" dur="6s" repeatCount="indefinite"/></circle>
+<rect class="motion-art" x="28" y="109" width="301" height="260" rx="10" fill="none" stroke="#c1eb80" stroke-width="2" opacity=".12"><animate attributeName="opacity" values=".12;.92;.12;.12" keyTimes="0;.22;.40;1" begin="0s" dur="6s" repeatCount="indefinite"/></rect><rect class="motion-art" x="350" y="109" width="301" height="260" rx="10" fill="none" stroke="#c1eb80" stroke-width="2" opacity=".12"><animate attributeName="opacity" values=".12;.92;.12;.12" keyTimes="0;.22;.40;1" begin="2s" dur="6s" repeatCount="indefinite"/></rect><rect class="motion-art" x="672" y="109" width="301" height="260" rx="10" fill="none" stroke="#c1eb80" stroke-width="2" opacity=".12"><animate attributeName="opacity" values=".12;.92;.12;.12" keyTimes="0;.22;.40;1" begin="4s" dur="6s" repeatCount="indefinite"/></rect>
+</g></g><rect x=".5" y=".5" width="999" height="399" rx="18" fill="none" stroke="#53695b"/>
 </svg>
