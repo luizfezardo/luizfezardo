@@ -7,8 +7,6 @@
  <linearGradient id="spectrum"><stop stop-color="#f05b61"/><stop offset=".2" stop-color="#f5a049"/><stop offset=".4" stop-color="#f3d75e"/><stop offset=".6" stop-color="#6dc674"/><stop offset=".8" stop-color="#5da9ef"/><stop offset="1" stop-color="#9a7ce9"/></linearGradient>
  <linearGradient id="inside" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f5f5fa" stop-opacity=".48"/><stop offset="1" stop-color="#e4ecfb" stop-opacity=".12"/></linearGradient>
  <clipPath id="frame"><rect x="1" y="1" width="918" height="308" rx="18"/></clipPath>
-<linearGradient id="pulseLight"><stop offset="0" stop-color="white" stop-opacity="0"/><stop offset=".48" stop-color="white" stop-opacity=".7"/><stop offset=".54" stop-color="white" stop-opacity=".7"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
-<clipPath id="rainbowClip"><path d="M706.7 140 L920 171V231L718.39 160.4Z"/></clipPath>
 </defs>
 <g clip-path="url(#frame)">
 <rect width="920" height="310" fill="url(#background)"/>
@@ -27,15 +25,6 @@
 <path d="M395 190 598 160" stroke="#f6f6ff" stroke-width="2.1" fill="none"/>
 <path d="M598 160 706.7 140 718.3 160.4Z" fill="url(#inside)"/>
 <path d="M706.70 140.00L920 171V181L708.65 143.40Z" fill="#f05b61"/><path d="M708.65 143.40L920 181V191L710.59 146.80Z" fill="#f5a049"/><path d="M710.59 146.80L920 191V201L712.54 150.20Z" fill="#f3d75e"/><path d="M712.54 150.20L920 201V211L714.49 153.60Z" fill="#6dc674"/><path d="M714.49 153.60L920 211V221L716.44 157.00Z" fill="#5da9ef"/><path d="M716.44 157.00L920 221V231L718.39 160.40Z" fill="#9a7ce9"/>
-<g aria-hidden="true">
- <circle r="4.6" fill="#e9f5ff" opacity="0">
-  <animateMotion dur="4.5s" repeatCount="indefinite" path="M395 190 L598 160 L712.5 150" keyPoints="0;1;1" keyTimes="0;.42;1" calcMode="linear"/>
-  <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.36;.42;1" dur="4.5s" repeatCount="indefinite"/>
- </circle>
- <g clip-path="url(#rainbowClip)"><rect x="647" y="110" width="62" height="142" fill="url(#pulseLight)">
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 0;305 0;305 0" keyTimes="0;.42;.94;1" dur="4.5s" repeatCount="indefinite"/>
- </rect></g>
-</g>
 <path d="M658 55 548 247H768Z" fill="none" stroke="#d9dce6" stroke-width="2.2" stroke-linejoin="round"/>
 </g>
 <rect x=".5" y=".5" width="919" height="309" rx="18" fill="none" stroke="#41454e"/>
