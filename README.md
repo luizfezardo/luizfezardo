@@ -2,9 +2,9 @@
 
 ## Oi, eu sou o Luiz Felipe
 
-Estudo Ciência da Computação e meu foco é infraestrutura de TI, redes de computadores e administração de sistemas.
+Faço Ciência da Computação e curto bastante infraestrutura de TI e redes.
 
-Gosto de trabalhar com infraestrutura na prática, seja instalando um AP, organizando um rack ou resolvendo falhas de rede em campo. Não me incomoda ir a lugares onde poucos gostam ou querem ir; é justamente essa parte do trabalho que mais me atrai. Tenho interesse especial em Active Directory e no monitoramento de ambientes com Zabbix e Grafana.
+Gosto de botar a mão na massa, subir uma escada pra instalar um AP, mexer em rack e ir a lugares onde ninguém quer ir pra resolver um problema de rede. Também curto mexer com Active Directory, Zabbix e Grafana.
 
 ## Tecnologias e áreas de interesse
 
