@@ -9,7 +9,7 @@ Gosto de entender como os serviços se comunicam e investigar problemas de conec
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/interesses-mobile.svg">
-  <img src="assets/interesses.svg" width="846" alt="Infraestrutura e monitoramento • Active Directory, Zabbix e Grafana. Redes • Ubiquiti UniFi, Aruba e TP-Link Omada. Linux e hardware • Ubuntu, Orange Pi e Raspberry Pi. Bancos de dados • SQL Server e MySQL.">
+  <img src="assets/interesses.svg" width="846" alt="Infraestrutura e monitoramento • Active Directory, Zabbix e Grafana. Redes • Ubiquiti UniFi, Aruba e TP-Link Omada. Servidores e contêineres • Ubuntu Server e Docker. Hardware • Orange Pi e Raspberry Pi. Bancos de dados • SQL Server e MySQL.">
 </picture>
 
 ## Projetos
