@@ -1,4 +1,4 @@
-![Luiz Felipe — Infraestrutura de TI e redes, representadas por um prisma triangular e um espectro de cores](https://raw.githubusercontent.com/luizfezardo/luizfezardo/42d75ffe0a6a7bba90af78d96d631d2bb74b7c9d/assets/signal-network.svg)
+![Luiz Felipe — Infraestrutura de TI e redes, representadas por um prisma triangular e um espectro de cores](https://raw.githubusercontent.com/luizfezardo/luizfezardo/aab61de822c21658524cdc95ba9b3e605c839edf/assets/signal-network.svg)
 
 ## Sobre mim
 
