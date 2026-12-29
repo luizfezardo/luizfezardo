@@ -4,17 +4,11 @@
 
 Meu foco é infraestrutura de TI, redes de computadores e monitoramento de ambientes.
 
-## Áreas de interesse
+## Tecnologias e áreas de interesse
 
-| | Área |
-| :--- | :--- |
-| 🔹 **Active Directory** | Administração de domínios, usuários e políticas de grupo |
-| 🟣 **Redes** | Conectividade, endereçamento, serviços de rede e diagnóstico |
-| 🟡 **Ubiquiti / UniFi** | Gerenciamento de redes e equipamentos |
-| 🟦 **Aruba** | Infraestrutura de redes LAN e Wi-Fi |
-| 🟩 **TP-Link** | Redes cabeadas e sem fio |
-| 🟠 **Zabbix** | Monitoramento de infraestrutura e disponibilidade |
-| 🟢 **Grafana** | Dashboards e visualização de métricas |
+![Infraestrutura e monitoramento: Active Directory, Zabbix e Grafana](assets/infraestrutura.svg)
+
+![Redes e conectividade: Ubiquiti UniFi, Aruba e TP-Link](assets/redes.svg)
 
 ## Projeto principal
 
