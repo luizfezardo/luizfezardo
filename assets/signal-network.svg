@@ -17,6 +17,7 @@
  <g font-family="monospace" font-size="12" letter-spacing=".55" fill="#bfc5ce">
  <text x="55" y="203">ACTIVE DIRECTORY  /  ZABBIX</text>
  <text x="55" y="225">GRAFANA  /  UBIQUITI · UNIFI</text>
+ <text x="55" y="247">ARUBA  /  TP-LINK</text>
  </g>
 </g>
 <path d="M658 55 548 247H768Z" fill="url(#glass)"/>
