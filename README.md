@@ -13,7 +13,7 @@ Também gosto de entender como os serviços se comunicam e investigar problemas 
 
 <picture>
   <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/luizfezardo/luizfezardo/02d8ef8b1bdbaf9740355e4232820dbf554a9026/assets/mapa-interesses-mobile.svg">
-  <img src="https://raw.githubusercontent.com/luizfezardo/luizfezardo/02d8ef8b1bdbaf9740355e4232820dbf554a9026/assets/mapa-interesses.svg" width="846" alt="Mapa de interesses. Infraestrutura e monitoramento • Active Directory, Zabbix e Grafana. Redes • Ubiquiti UniFi, Aruba e TP-Link Omada. Servidores e virtualização • Windows Server, Linux, Docker e VMware. Hardware e manutenção • Computadores, Orange Pi e Raspberry Pi. Bancos de dados • SQL Server e MySQL. Firewalls • FortiGate e SonicWall.">
+  <img src="https://raw.githubusercontent.com/luizfezardo/luizfezardo/452879977faa0459f25207ad284008d1a5f58e0b/assets/mapa-interesses.svg" width="846" alt="Mapa de interesses. Infraestrutura e monitoramento • Active Directory, Zabbix e Grafana. Redes • Ubiquiti UniFi, Aruba e TP-Link Omada. Servidores e virtualização • Windows Server, Linux, Docker e VMware. Hardware e manutenção • Computadores, Orange Pi e Raspberry Pi. Bancos de dados • SQL Server e MySQL. Firewalls • FortiGate e SonicWall.">
 </picture>
 
 ## Projetos
