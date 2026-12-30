@@ -7,11 +7,13 @@ Estudo Ciência da Computação na **Unoesc** e trabalho como **Assistente de TI
 
 No dia a dia, administro usuários, grupos e permissões no **Active Directory**, trabalho com equipamentos de rede **Aruba, TP-Link e UniFi** e monitoro servidores e serviços com **Zabbix e Grafana**.
 
-Gosto de entender como os serviços se comunicam e investigar problemas de conectividade, seja instalando um AP, organizando um rack ou indo a lugares onde poucos gostam de trabalhar para resolver uma falha.
+Sou entusiasta de informática e a **manutenção de computadores** é um dos meus pontos fortes. Gosto de abrir o gabinete, testar os componentes e descobrir o que está causando o problema.
+
+Também gosto de entender como os serviços se comunicam e investigar problemas de conectividade, seja instalando um AP, organizando um rack ou indo a lugares onde poucos gostam de trabalhar para resolver uma falha.
 
 <picture>
-  <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/luizfezardo/luizfezardo/6c0abb0073909e778e8dcf258101b81335e112b4/assets/mapa-interesses-mobile.svg">
-  <img src="https://raw.githubusercontent.com/luizfezardo/luizfezardo/6c0abb0073909e778e8dcf258101b81335e112b4/assets/mapa-interesses.svg" width="846" alt="Mapa de interesses. Infraestrutura e monitoramento • Active Directory, Zabbix e Grafana. Redes • Ubiquiti UniFi, Aruba e TP-Link Omada. Servidores e virtualização • Windows Server, Linux, Docker e VMware. Linux e hardware • Linux, Orange Pi e Raspberry Pi. Bancos de dados • SQL Server e MySQL. Firewalls • FortiGate e SonicWall.">
+  <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/luizfezardo/luizfezardo/02d8ef8b1bdbaf9740355e4232820dbf554a9026/assets/mapa-interesses-mobile.svg">
+  <img src="https://raw.githubusercontent.com/luizfezardo/luizfezardo/02d8ef8b1bdbaf9740355e4232820dbf554a9026/assets/mapa-interesses.svg" width="846" alt="Mapa de interesses. Infraestrutura e monitoramento • Active Directory, Zabbix e Grafana. Redes • Ubiquiti UniFi, Aruba e TP-Link Omada. Servidores e virtualização • Windows Server, Linux, Docker e VMware. Hardware e manutenção • Computadores, Orange Pi e Raspberry Pi. Bancos de dados • SQL Server e MySQL. Firewalls • FortiGate e SonicWall.">
 </picture>
 
 ## Projetos
