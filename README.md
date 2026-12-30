@@ -3,7 +3,7 @@
   <img src="https://raw.githubusercontent.com/luizfezardo/luizfezardo/0f2c001f517969f05abe3ce4c3c03d07140bea22/assets/prisma.svg" width="846" alt="Luiz Felipe — Infraestrutura de TI e redes">
 </picture>
 
-Estudo Ciência da Computação na **Unoesc** e trabalho como **Assistente de TI na Carboni** desde junho de 2025. Meu foco é suporte técnico, infraestrutura de redes e administração de sistemas.
+Estudo Ciência da Computação na **Unoesc** e trabalho como **Assistente de TI**. Meu foco é suporte técnico, infraestrutura de redes e administração de sistemas.
 
 No dia a dia, administro usuários, grupos e permissões no **Active Directory**, trabalho com equipamentos de rede **Aruba, TP-Link e UniFi** e monitoro servidores e serviços com **Zabbix e Grafana**.
 
